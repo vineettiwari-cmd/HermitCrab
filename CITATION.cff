@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use HermitCrab, its data or its models, please cite them as below."
+title: "HermitCrab: fidelity-aware distillation of crystal-structure knowledge into a composition-only transformer for multi-fidelity band-gap prediction"
+type: software
+authors:
+  - family-names: Tiwari
+    given-names: Vineet
+    email: vineet.praveen2023@vitstudent.ac.in
+    affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+  - family-names: Srivastava
+    given-names: Aditya
+    affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+  - family-names: Kumar
+    given-names: Manish
+    affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+license: MIT
+version: "1.0"
+date-released: "2026-12-07"
+keywords:
+  - band gap
+  - multi-fidelity learning
+  - knowledge distillation
+  - ALIGNN
+  - CrabNet
+  - materials informatics
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24919779
+    description: "Datasets, trained models and predictions (Zenodo)"
