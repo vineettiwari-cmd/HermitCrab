@@ -110,7 +110,7 @@ behind them is in the Zenodo record.
 ### 1 · Get the code and environment
 
 ```bash
-git clone https://github.com/<your-username>/HermitCrab.git
+git clone https://github.com/vineettiwari-cmd/HermitCrab.git
 cd HermitCrab
 conda env create -f environment.yml      # creates the "alignn_train" environment
 conda activate alignn_train
