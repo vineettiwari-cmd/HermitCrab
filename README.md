@@ -16,11 +16,6 @@ School of Electronics Engineering, Vellore Institute of Technology, Vellore, Ind
 ---
 <img width="800" height="450" alt="HermitCrab_highlight" src="https://github.com/user-attachments/assets/f4ce4cc7-613d-463b-aa4a-46220c432ea2" />
 
-▶ Full 80-second narrated teaser:
-
-https://github.com/user-attachments/assets/d59ba432-712e-4d1d-a469-ac974525b51b
-
-
 
 ## The idea in one paragraph
 
